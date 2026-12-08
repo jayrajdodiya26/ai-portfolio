@@ -20,4 +20,4 @@ Copy `.env.example` to `.env.local` and enter approved HTTPS GitHub and LinkedIn
 
 ## Content and publication
 
-`app/content.mjs` contains project descriptions. The home page separates independent demos, professional work, and self-reported credentials. Before publishing, confirm approval for the public personal details, check credential spelling against the certificate, and set the confirmed public repository and profile URLs. This source omits private contact information and the resume.
+`app/content.mjs` contains project descriptions. The home page separates independent demos, professional work, and the Anthropic credential, which links to its public Credly verification page. This source omits private contact information and the resume.

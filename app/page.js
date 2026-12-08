@@ -52,7 +52,9 @@ export default function Home() {
           <h3>From frontend architecture to AI solutions</h3>
           <p>Working with global clients taught me to understand how a team works before designing a solution. I’m applying that approach to AI workflows with explicit review points, traceable inputs and reproducible outputs.</p>
           <h3>Certification</h3>
-          <p>Claude Certified Developer – Foundations · Anthropic <span className="muted">(self-reported)</span></p>
+          <p>Claude Certified Developer - Foundations · Anthropic</p>
+          <p className="muted">Issued <time dateTime="2026-11-30">November 30, 2026</time> · Expires <time dateTime="2027-11-30">November 30, 2027</time></p>
+          <p><a href="https://www.credly.com/badges/906c7ddc-b7ce-41a8-8afe-754a13966c60">Verify certification on Credly</a></p>
           <h3>Education</h3>
           <p>Bachelor of Engineering, Computer Engineering · Gujarat Technological University, 2020</p>
         </div>
