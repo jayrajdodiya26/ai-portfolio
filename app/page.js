@@ -18,11 +18,7 @@ export default function Home() {
       <section className="hero">
         <p className="kicker">Software engineering · Applied AI</p>
         <h1>Jayraj Dodiya</h1>
-        <p className="hero-certification">
-          <a href={claudeCertification.url}>{claudeCertification.title}</a>
-          <span>{claudeCertification.issuer}</span>
-        </p>
-        <p className="lede">I build enterprise web applications and prototype AI workflows for business teams.</p>
+        <p className="lede">I’m a Claude Certified Developer who builds enterprise web applications and prototypes AI workflows for business teams.</p>
         <div className="actions">
           <a className="button" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
           {links.map(([label, url]) => <a key={label} href={url}>{label}</a>)}
