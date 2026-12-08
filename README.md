@@ -21,3 +21,9 @@ Copy `.env.example` to `.env.local` and enter approved HTTPS GitHub and LinkedIn
 ## Content and publication
 
 `app/content.mjs` contains project descriptions. The home page separates independent demos, professional work, and the Anthropic credential, which links to its public Credly verification page. This source omits private contact information and the resume.
+
+## Interactive workflow demos
+
+The three project pages run synthetic examples in the browser. They need no credentials or backend. The original n8n workflows and their local run screenshots are linked separately.
+
+To refresh the browser logic and screenshots, check out the three demo repositories as siblings of this repository and run `node scripts/sync-demos.mjs`. This snapshots selected workflow code and fixtures as normal JavaScript modules. Builds and deployments use the checked-in snapshots.
