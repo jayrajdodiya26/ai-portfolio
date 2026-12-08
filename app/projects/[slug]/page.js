@@ -32,8 +32,8 @@ export default async function ProjectPage({ params }) {
         {repo && <a className="button" href={repo}>View source on GitHub ↗</a>}</div>
       </section>
       <WorkflowDemo slug={slug} hasGroq={Boolean(project.groq)} />
-      <section className="section">
-        <h2>Workflow</h2>
+      <section className="section" id="workflow">
+        <h2>How the n8n workflow works</h2>
         <ol className="flow">{project.steps.map(step => <li key={step}>{step}</li>)}</ol>
         <div className="detail-grid">
           <div><h3>What it demonstrates</h3><ul>{project.supports.map(item => <li key={item}>{item}</li>)}</ul></div>

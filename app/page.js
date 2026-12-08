@@ -28,7 +28,7 @@ export default function Home() {
       <section className="section" id="projects">
         <div className="section-heading">
           <h2>AI workflow demos</h2>
-          <p>Independent n8n projects built with sample data.</p>
+          <p>Try three business workflows with sample data. No sign-in needed.</p>
         </div>
         <div className="cards">
           {projects.map(project => (
@@ -36,7 +36,10 @@ export default function Home() {
               <p className="kicker">{project.area}{project.groq && " · GroqCloud integration"}</p>
               <h3>{project.title}</h3>
               <p>{project.intro}</p>
-              <Link href={`/projects/${project.slug}`}>View workflow <span aria-hidden="true">↗</span><span className="sr-only"> for {project.title}</span></Link>
+              <div className="card-actions">
+                <Link className="button" href={`/projects/${project.slug}/#demo`}>Try demo<span className="sr-only"> for {project.title}</span></Link>
+                <Link href={`/projects/${project.slug}/#workflow`}>How it works<span className="sr-only"> for {project.title}</span></Link>
+              </div>
             </article>
           ))}
         </div>

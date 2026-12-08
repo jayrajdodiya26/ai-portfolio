@@ -117,16 +117,32 @@ function Reporting() {
   );
 }
 
-const demos = { recruitment: Recruitment, 'skincare-support': Support, 'business-reporting': Reporting };
+const demos = {
+  recruitment: {
+    Component: Recruitment,
+    instruction: 'Choose a fictional résumé and click Review source evidence. Compare the quoted lines, then acknowledge the review.',
+  },
+  'skincare-support': {
+    Component: Support,
+    instruction: 'Try the return-policy question for an approved answer. Then pick the order-tracking question to see a human handoff.',
+  },
+  'business-reporting': {
+    Component: Reporting,
+    instruction: 'Click Calculate KPIs to see gross sales, refunds, and net sales. Change the dates to see which orders count.',
+  },
+};
 
 export default function WorkflowDemo({ slug, hasGroq }) {
-  const Demo = demos[slug];
+  const { Component: Demo, instruction } = demos[slug];
   return (
     <section className="section workflow-demo" id="demo">
       <h2>Try the demo</h2>
-      <p>This browser demo uses the workflow’s sample data and logic. The original n8n workflow runs separately.</p>
-      {hasGroq && <p><strong>Offline mode.</strong> This public demo makes no GroqCloud API calls.</p>}
+      <p>{instruction}</p>
       <Demo />
+      <p className="muted demo-note">
+        This browser demo uses sample data. <a href="#workflow">See how the original n8n workflow runs</a>.
+        {hasGroq && ' The public demo makes no GroqCloud API calls.'}
+      </p>
     </section>
   );
 }

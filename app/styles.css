@@ -38,7 +38,9 @@ h3 { font-size: 1.2rem; line-height: 1.25; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.8rem; }
 .card { display: flex; flex-direction: column; min-height: 16rem; padding: clamp(1.1rem, 3vw, 1.8rem); background: var(--soft); border-top: 3px solid var(--ink); }
 .card h3 { font-size: 1.43rem; }
-.card > a { margin-top: auto; padding-top: 0.75rem; align-self: flex-start; font-weight: 650; }
+.card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.85rem; margin-top: auto; padding-top: 0.75rem; }
+.card-actions a { font-weight: 650; }
+.demo-note { margin-top: 1rem; font-size: 0.9rem; }
 .detail-grid { display: grid; grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr); gap: 1.5rem 3rem; }
 .detail-grid p + h3 { margin-top: 1.4rem; }
 .detail-grid ul { padding-left: 1.15rem; }
