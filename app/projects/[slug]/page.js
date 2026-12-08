@@ -31,7 +31,7 @@ export default async function ProjectPage({ params }) {
         <div className="actions"><a className="button" href="#demo">Try demo</a>
         {repo && <a className="button" href={repo}>View source on GitHub ↗</a>}</div>
       </section>
-      <WorkflowDemo slug={slug} />
+      <WorkflowDemo slug={slug} hasGroq={Boolean(project.groq)} />
       <section className="section">
         <h2>Workflow</h2>
         <ol className="flow">{project.steps.map(step => <li key={step}>{step}</li>)}</ol>
@@ -39,6 +39,11 @@ export default async function ProjectPage({ params }) {
           <div><h3>What it demonstrates</h3><ul>{project.supports.map(item => <li key={item}>{item}</li>)}</ul></div>
           <div><h3>Scope</h3><p>{project.boundary}</p></div>
         </div>
+        {project.groq && <div>
+          <h3>Optional GroqCloud integration</h3>
+          <p>{project.groq.description}</p>
+          {repo && <p><a href={`${repo.replace(/\/$/, '')}#${project.groq.setupAnchor}`}>GroqCloud setup on GitHub ↗</a></p>}
+        </div>}
         <p><a href={`/workflow-evidence/${slug}.png`}>View screenshot from the local n8n run ↗</a></p>
       </section>
     </article>

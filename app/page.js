@@ -27,7 +27,7 @@ export default function Home() {
         <div className="cards">
           {projects.map(project => (
             <article className="card" key={project.slug}>
-              <p className="kicker">{project.area}</p>
+              <p className="kicker">{project.area}{project.groq && " · GroqCloud integration"}</p>
               <h3>{project.title}</h3>
               <p>{project.intro}</p>
               <Link href={`/projects/${project.slug}`}>View workflow <span aria-hidden="true">↗</span><span className="sr-only"> for {project.title}</span></Link>

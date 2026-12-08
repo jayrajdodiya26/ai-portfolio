@@ -119,12 +119,13 @@ function Reporting() {
 
 const demos = { recruitment: Recruitment, 'skincare-support': Support, 'business-reporting': Reporting };
 
-export default function WorkflowDemo({ slug }) {
+export default function WorkflowDemo({ slug, hasGroq }) {
   const Demo = demos[slug];
   return (
     <section className="section workflow-demo" id="demo">
       <h2>Try the demo</h2>
       <p>This browser demo uses the workflow’s sample data and logic. The original n8n workflow runs separately.</p>
+      {hasGroq && <p><strong>Offline mode.</strong> This public demo makes no GroqCloud API calls.</p>}
       <Demo />
     </section>
   );
