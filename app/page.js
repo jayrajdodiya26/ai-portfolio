@@ -1,0 +1,62 @@
+import Link from 'next/link';
+import { projects, publicLink } from './content.mjs';
+
+export default function Home() {
+  const links = [
+    ['GitHub', publicLink(process.env.PORTFOLIO_GITHUB, ['github.com'])],
+    ['LinkedIn', publicLink(process.env.PORTFOLIO_LINKEDIN, ['linkedin.com', 'www.linkedin.com'])],
+  ].filter(([, url]) => url);
+
+  return (
+    <>
+      <section className="hero">
+        <p className="kicker">Software engineering · Applied AI</p>
+        <h1>Jayraj Dodiya</h1>
+        <p className="lede">I build enterprise web applications and prototype AI workflows for business teams.</p>
+        <div className="actions">
+          <a className="button" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+          {links.map(([label, url]) => <a key={label} href={url}>{label}</a>)}
+        </div>
+      </section>
+
+      <section className="section" id="projects">
+        <div className="section-heading">
+          <h2>AI workflow demos</h2>
+          <p>Independent n8n projects built with sample data.</p>
+        </div>
+        <div className="cards">
+          {projects.map(project => (
+            <article className="card" key={project.slug}>
+              <p className="kicker">{project.area}</p>
+              <h3>{project.title}</h3>
+              <p>{project.intro}</p>
+              <Link href={`/projects/${project.slug}`}>View workflow <span aria-hidden="true">↗</span><span className="sr-only"> for {project.title}</span></Link>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section detail-grid" id="experience">
+        <div className="section-heading"><h2>Professional experience</h2></div>
+        <div>
+          <h3>Software Engineer · Codal Inc.</h3>
+          <p className="muted">July 2021 – Present</p>
+          <p>I lead frontend architecture for enterprise projects, translate client requirements into implementation plans, and mentor junior engineers. My work spans healthcare, finance and CRM, with React, Next.js and TypeScript.</p>
+          <p>I use AI-assisted tools for rapid prototyping and debugging in my software delivery work.</p>
+        </div>
+      </section>
+
+      <section className="section detail-grid" id="learning">
+        <div className="section-heading"><h2>Learning journey</h2></div>
+        <div>
+          <h3>From frontend architecture to AI solutions</h3>
+          <p>Working with global clients taught me to understand how a team works before designing a solution. I’m applying that approach to AI workflows with explicit review points, traceable inputs and reproducible outputs.</p>
+          <h3>Certification</h3>
+          <p>Claude Certified Developer – Foundations · Anthropic <span className="muted">(self-reported)</span></p>
+          <h3>Education</h3>
+          <p>Bachelor of Engineering, Computer Engineering · Gujarat Technological University, 2020</p>
+        </div>
+      </section>
+    </>
+  );
+}
