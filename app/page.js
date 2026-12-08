@@ -3,7 +3,7 @@ import { projects, publicLink } from './content.mjs';
 
 export default function Home() {
   const links = [
-    ['GitHub', publicLink(process.env.PORTFOLIO_GITHUB, ['github.com'])],
+    ['GitHub', publicLink(process.env.PORTFOLIO_GITHUB || 'https://github.com/jayrajdodiya26', ['github.com'])],
     ['LinkedIn', publicLink(process.env.PORTFOLIO_LINKEDIN, ['linkedin.com', 'www.linkedin.com'])],
   ].filter(([, url]) => url);
 

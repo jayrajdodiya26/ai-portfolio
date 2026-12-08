@@ -16,7 +16,7 @@ Open <http://127.0.0.1:3000>. Run `npm run build` to generate the static site in
 
 ## Add verified links
 
-Copy `.env.example` to `.env.local` and enter approved HTTPS GitHub and LinkedIn links. Leave missing links blank. Profile and repository URLs are configured at build time. The site omits links that are missing or use an unexpected host.
+Copy `.env.example` to `.env.local` and enter approved HTTPS GitHub and LinkedIn links. The GitHub profile and the three demo repositories are linked by default. Set build-time overrides if those URLs change. LinkedIn appears when a URL is configured. Links with an unexpected host are omitted.
 
 ## Content and publication
 

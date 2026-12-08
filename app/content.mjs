@@ -7,6 +7,7 @@ export const projects = [
     steps: ['Synthetic résumé', 'Extract source lines', 'Pause for reviewer'],
     supports: ['Human acknowledgment and expiry', 'Source evidence for each item', 'Synthetic intake fixtures'],
     boundary: 'The demo pauses for acknowledgment. Reviewers make all hiring decisions, and no candidate is scored or ranked.',
+    repository: 'https://github.com/jayrajdodiya26/recruitment-assistant',
     envKey: 'PORTFOLIO_RECRUITMENT_REPO',
   },
   {
@@ -17,6 +18,7 @@ export const projects = [
     steps: ['Customer question', 'Match approved knowledge', 'Reply or escalate'],
     supports: ['Source IDs in replies', 'Structured handoff for an agent', 'Optional GroqCloud tone selection'],
     boundary: 'The knowledge base is fictional. The workflow uses approved responses and hands off medical or uncertain requests.',
+    repository: 'https://github.com/jayrajdodiya26/skincare-support',
     envKey: 'PORTFOLIO_SUPPORT_REPO',
   },
   {
@@ -27,6 +29,7 @@ export const projects = [
     steps: ['Business data', 'Calculate metrics', 'Summarize results'],
     supports: ['Deterministic KPI calculations', 'Synthetic sample data', 'Optional GroqCloud summary'],
     boundary: 'The workflow calculates KPI values before any model call. A summary is supplementary to the calculated report.',
+    repository: 'https://github.com/jayrajdodiya26/business-reporting',
     envKey: 'PORTFOLIO_REPORTING_REPO',
   },
 ];

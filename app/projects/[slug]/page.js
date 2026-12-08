@@ -19,7 +19,7 @@ export default async function ProjectPage({ params }) {
   const project = projects.find(candidate => candidate.slug === slug);
   if (!project) notFound();
 
-  const repo = publicLink(process.env[project.envKey], ['github.com']);
+  const repo = publicLink(process.env[project.envKey] || project.repository, ['github.com']);
   return (
     <article>
       <section className="hero project-hero">
